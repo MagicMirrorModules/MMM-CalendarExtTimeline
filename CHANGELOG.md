@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.1.0](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline/compare/v2.0.1...v2.1.0) (2026-12-10)
+
+### Added
+
+* **config:** add module config schema ([9ba9f4f](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline/commit/9ba9f4f12b5223e1c058944c6c68a7bc7f7454ec))
+
+### Chores
+
+* update devDependencies ([f1be866](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline/commit/f1be8668f9b69846afcbf60650506e97cfb567f3))
+
 ## [2.0.1](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline/compare/v2.0.0...v2.0.1) (2026-10-11)
 
 ### Fixed
