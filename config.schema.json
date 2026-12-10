@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": ["static", "dynamic"],
+      "default": "static",
+      "description": "Static uses begin_hour/end_hour; dynamic starts at the current hour"
+    },
+    "refresh_interval_sec": {
+      "type": "integer",
+      "minimum": 60,
+      "default": 60,
+      "description": "Timeline refresh interval in seconds"
+    },
+    "table_title_format": {
+      "type": "string",
+      "default": "ddd, MMM Do",
+      "description": "Title date format pattern"
+    },
+    "begin_hour": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 24,
+      "default": 8,
+      "description": "Static timeline start hour"
+    },
+    "end_hour": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 24,
+      "default": 20,
+      "description": "Static end hour or dynamic number of hours to show"
+    },
+    "fromNow": {
+      "type": "integer",
+      "default": 0,
+      "description": "Day offset from today; positive is future, negative is past"
+    },
+    "time_display_section_count": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 6,
+      "description": "Number of time sections shown in the header"
+    },
+    "calendars": {
+      "type": "array",
+      "default": [],
+      "items": { "type": "string" },
+      "description": "Calendar names to display"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["CALENDAR", "CALEXT2"],
+      "default": "CALENDAR",
+      "description": "Event source"
+    },
+    "transform": {
+      "description": "JavaScript callback used to transform CalendarExt2 events"
+    }
+  }
+}
